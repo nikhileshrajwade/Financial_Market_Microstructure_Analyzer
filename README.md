@@ -46,7 +46,7 @@ The project uses real-time data from **Yahoo Finance** and performs statistical 
 ### 🔹 Screenshot 1: Live User Input via Terminal
 This screenshot shows the command-line interface where the user enters the stock name, selects the time interval, and chooses the data resolution for analysis.
 
-![Use Input terminal](screenshots/terminal.png)
+![Use Input terminal](graph/terminal.png)
 
 ---
 
@@ -54,7 +54,7 @@ This screenshot shows the command-line interface where the user enters the stock
 This screenshot displays the complete visualization window showing intraday price movement, volatility clustering, price–volume relationship, moving average crossover, return distribution, and drawdown analysis.
 
 
-![Stock Analysis Graph](screenshots/graph.png)
+![Stock Analysis Graph](graph/graph.png)
 
 ---
 
